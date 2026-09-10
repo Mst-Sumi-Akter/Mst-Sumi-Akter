@@ -109,7 +109,7 @@ This project focuses on community engagement, real-time food availability, and u
 Live demo: https://gamehub-nine-indol.vercel.app/
 
 🔹Project Overview
-GameHub is an online library to discover and support indie game developers. Browse, read details, and install games.
+GameHub is an online library for discovering and supporting indie game developers. Browse, read details, and install games.
 
 🔹 Key Features
  1. Responsive single-page React app <br>
