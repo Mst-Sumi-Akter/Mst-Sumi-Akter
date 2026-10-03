@@ -150,4 +150,4 @@ GameHub is an online library for discovering and supporting indie game developer
 3. Database: MongoDB. <br>
 4. Authentication: Firebase, JWT.
 
---------
+-------
